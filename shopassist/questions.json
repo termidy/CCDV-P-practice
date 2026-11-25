@@ -1,0 +1,102 @@
+[
+ {
+  "question": "Can I return a smart lamp if I lost its remote?",
+  "article": "KB-0403",
+  "answer_has": "every part they came with"
+ },
+ {
+  "question": "Can I put my rain jacket in the washing machine?",
+  "article": "KB-0404",
+  "answer_has": "machine wash breaks the coating"
+ },
+ {
+  "question": "How should I store my down coat?",
+  "article": "KB-0404",
+  "answer_has": "keeps its warmth"
+ },
+ {
+  "question": "Can I return a used light bulb?",
+  "article": "KB-0403",
+  "answer_has": "Bulbs that were used"
+ },
+ {
+  "question": "My lamp shade came with a dent. What should I do?",
+  "article": "KB-0403",
+  "answer_has": "mark or a dent"
+ },
+ {
+  "question": "I got my order three weeks ago. Is it too late to send it back?",
+  "article": "KB-0401",
+  "answer_has": "within 30 days of the delivery date"
+ },
+ {
+  "question": "How long until my money is back on my card?",
+  "article": "KB-0401",
+  "answer_has": "within 5 business days"
+ },
+ {
+  "question": "Is there a fee to send something back?",
+  "article": "KB-0401",
+  "answer_has": "Return labels are free"
+ },
+ {
+  "question": "I bought a coat in the end of season sale. Can I send it back?",
+  "article": "KB-0402",
+  "answer_has": "Clearance jackets"
+ },
+ {
+  "question": "Is my gift card still good after two years?",
+  "article": "KB-0405",
+  "answer_has": "never expires"
+ },
+ {
+  "question": "I lost my gift card. Can you help?",
+  "article": "KB-0405",
+  "answer_has": "block a lost card"
+ },
+ {
+  "question": "How much is gift wrapping?",
+  "article": "KB-0406",
+  "answer_has": "4 dollars per item"
+ },
+ {
+  "question": "If my friend returns my gift, do I get the money back?",
+  "article": "KB-0406",
+  "answer_has": "goes to the person who got it"
+ },
+ {
+  "question": "How long does express delivery take?",
+  "article": "KB-0407",
+  "answer_has": "1 to 2 business days"
+ },
+ {
+  "question": "Do you ship to Canada?",
+  "article": "KB-0407",
+  "answer_has": "United States and Canada"
+ },
+ {
+  "question": "My order arrived broken. Do I have to send it back?",
+  "article": "KB-0408",
+  "answer_has": "do not need to return the broken one"
+ },
+ {
+  "question": "I picked the wrong size a minute ago. Can I fix it?",
+  "article": "KB-0409",
+  "answer_has": "within one hour"
+ },
+ {
+  "question": "Why is there a 1 dollar charge on my card?",
+  "article": "KB-0410",
+  "answer_has": "hold of 1 dollar"
+ },
+ {
+  "question": "The price went down after I ordered. Can I get the difference?",
+  "article": "KB-0412",
+  "answer_has": "refund the difference once"
+ },
+ {
+  "question": "Can I use two promotion codes on one order?",
+  "article": "KB-0412",
+  "answer_has": "Only one promotion code"
+ }
+]
