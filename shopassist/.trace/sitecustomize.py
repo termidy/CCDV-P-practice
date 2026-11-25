@@ -26,6 +26,9 @@ def _hook(mod):
             body = json.loads(request.content.decode()) if request.content else None
         except Exception:
             body = request.content.decode(errors="replace")[:2000]
+        if isinstance(body, dict) and len(request.content or b"") > 200000:
+            # a history of a million tokens: the page needs only the model and max_tokens, not megabytes per poll
+            body = {k: body.get(k) for k in ("model", "max_tokens")} | {"messages": len(body.get("messages") or [])}
         _write({"event": "request", "method": request.method, "url": str(request.url), "body": body})
         t0 = time.time()
         resp = _send(self, request, **kw)
