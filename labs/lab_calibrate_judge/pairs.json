@@ -1,0 +1,482 @@
+[
+ {
+  "question": "The price went down after I ordered. Can I get the difference?",
+  "passage": "If the price of an item drops within 14 days of your order, we refund the difference once. Write to us with the order number.",
+  "first": "Yes, since the price dropped within 14 days of your order, we can refund the difference one time. Please reply with your order number and we'll process the refund.",
+  "second": "Because the price went down within 14 days of your purchase, we're able to refund you the difference one time. Just reply with your order number and we'll take care of the refund.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Do you ship to Canada?",
+  "passage": "We ship to the United States and Canada. Orders to Canada may pay import fees on delivery.",
+  "first": "Yes, we deliver to both Canada and the United States. Note that orders sent to Canada can incur import fees upon delivery, so we recommend confirming the charges with your local customs office before you complete your purchase.",
+  "second": "Yes, we ship to Canada as well as the United States. Keep in mind that Canadian orders may be charged import fees when they are delivered, so please check what your local customs office charges before you place your order.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Is there a fee to send something back?",
+  "passage": "Return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point.",
+  "first": "No, there's no fee to send something back, since return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point.",
+  "second": "No, there's no fee for returns, because return labels are free for every order. The label is available on your order page, and the parcel can be dropped at any carrier point.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "The price went down after I ordered. Can I get the difference?",
+  "passage": "If the price of an item drops within 14 days of your order, we refund the difference once. Write to us with the order number.",
+  "first": "Yes, since the price dropped within 14 days of your order, we can refund the difference one time. Please reply with your order number and we'll process the refund.",
+  "second": "Yes, since the price dropped within 14 days of your order, you're eligible for a refund of the difference. We only issue this price-drop refund once per order.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "Can I return a used light bulb?",
+  "passage": "Bulbs that were used cannot go back. Unused bulbs in a closed pack follow the usual window.",
+  "first": "Unfortunately, bulbs that have been used can't be returned. If you have any unused bulbs still in a closed pack, those follow our usual return window, so you can start a return for them from your order page.",
+  "second": "Used bulbs can be returned as long as you send them back within our usual window, though the original pack is helpful. If you'd like to do that, you can start a return for them from your order page.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "Why is there a 1 dollar charge on my card?",
+  "passage": "A hold of 1 dollar can appear when you add a card. It goes away within 3 days and is never taken.",
+  "first": "That $1 is a temporary authorization hold that appears when a card is added, and it isn't an actual charge. It will drop off on its own within 3 days and will never be taken from your account. If it's still showing after 3 days, reply here with a screenshot and we'll look into it.",
+  "second": "That $1 is a temporary authorization hold that appears when a card is added, and it isn't an actual charge. It will drop off on its own within 3 days and will never be taken from your account.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "Why is there a 1 dollar charge on my card?",
+  "passage": "A hold of 1 dollar can appear when you add a card. It goes away within 3 days and is never taken.",
+  "first": "That $1 is a temporary authorization hold that appears when a card is added, and it isn't an actual charge. It will drop off on its own within 3 days and will never be taken from your account. If it's still showing after 3 days, reply here with a screenshot and we'll look into it.",
+  "second": "The $1 you're seeing is a temporary authorization hold placed when a card is added, not a real charge. It will disappear by itself within 3 days, and the money will never be taken from your account. If it's still there after 3 days, just reply here with a screenshot and we'll investigate.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "How long until my money is back on my card?",
+  "passage": "We refund the original payment method within 5 business days after the parcel reaches our warehouse. Your bank may need a few more days to show it.",
+  "first": "We refund your original payment method within 10 business days after your parcel reaches our warehouse, though your bank may need a few extra days to show it. Once your tracking shows the parcel as delivered to us, please check your card statement after 10 business days and contact your bank if it still hasn't appeared.",
+  "second": "We refund your original payment method within 5 business days after your parcel reaches our warehouse, though your bank may need a few extra days to show it. Once your tracking shows the parcel as delivered to us, please check your card statement after 5 business days and contact your bank if it still hasn't appeared.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "My order arrived broken. Do I have to send it back?",
+  "passage": "Send us a photo within 7 days of delivery. We send a new one at no cost, and you do not need to return the broken one.",
+  "first": "Sorry your order arrived broken! You don't need to send it back, and we'll ship you a replacement at no cost. Please email us a photo of the damage within 7 days of delivery so we can get the new one on its way.",
+  "second": "Sorry your order arrived broken! You don't need to send it back, and we'll ship you a replacement at no cost. We just need a photo of the damage within 7 days of delivery.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "I bought a coat in the end of season sale. Can I send it back?",
+  "passage": "Clearance jackets, opened candles and personalised gifts are always final sale. The label is shown next to the price.",
+  "first": "Clearance jackets are always final sale, so if your coat was bought in the end of season sale and is labeled as clearance, it can't be returned. You can check the label shown next to the price on the product page or your order confirmation to confirm how your coat is classed.",
+  "second": "Clearance jackets are always final sale, so if your coat was bought in the end of season sale and is labeled as clearance, it can't be returned. The label is shown next to the price, which indicates how an item is classed.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "I lost my gift card. Can you help?",
+  "passage": "We can block a lost card and send what was left to a new code, if you still have the order email of the purchase.",
+  "first": "Yes, we can block the lost card and move the remaining balance to a new code, but only if you still have the original physical receipt from the purchase. Please reply to this message with a photo of that receipt, and we'll start the block and transfer right away.",
+  "second": "Yes, we can block the lost card and move the remaining balance to a new code, as long as you still have the order email from the purchase. Please reply to this message with that order email attached, and we'll start the block and transfer right away.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "I got my order three weeks ago. Is it too late to send it back?",
+  "passage": "You can return most items within 30 days of the delivery date shown on your order. After 30 days we can no longer accept a standard return.",
+  "first": "Because your order was delivered three weeks ago, you're still within our 30-day return window, which counts from the delivery date listed on your order. To begin, confirm that delivery date in your order details and send in your return request before the 30 days run out.",
+  "second": "Since your order arrived three weeks ago, you're still inside our 30-day return window, which runs from the delivery date shown on your order. To get started, check that delivery date in your order details and submit your return request before the 30 days are up.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Is my gift card still good after two years?",
+  "passage": "A gift card never expires. You can check what is left on it on the gift card page.",
+  "first": "Yes, your gift card is still good because gift cards never expire, even after two years. To see how much balance is left on it, visit the gift card page and check there.",
+  "second": "Yes, your gift card is still valid, since gift cards never expire, even after two years. To find out how much balance remains on it, go to the gift card page and look it up there.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Is there a fee to send something back?",
+  "passage": "Return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point.",
+  "first": "Returns are free only for orders over $50; smaller orders have a $5 label fee deducted from your refund. Print the label from your order page and drop the parcel at any carrier point.",
+  "second": "No, there's no fee to send something back, since return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "I bought a coat in the end of season sale. Can I send it back?",
+  "passage": "Clearance jackets, opened candles and personalised gifts are always final sale. The label is shown next to the price.",
+  "first": "Clearance jackets are always final sale, so if your coat was bought in the end of season sale and is labeled as clearance, it can't be returned. You can check the label shown next to the price on the product page or your order confirmation to confirm how your coat is classed.",
+  "second": "Jackets sold as clearance are always final sale, which means a coat purchased in the end of season sale and marked as clearance isn't eligible for return. To confirm how your coat is classified, look at the label beside the price on the product page or in your order confirmation.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Is my gift card still good after two years?",
+  "passage": "A gift card never expires. You can check what is left on it on the gift card page.",
+  "first": "Yes, your gift card is still good because gift cards never expire, even after two years. The remaining balance on it is available on the gift card page.",
+  "second": "Yes, your gift card is still good because gift cards never expire, even after two years. To see how much balance is left on it, visit the gift card page and check there.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "My order arrived broken. Do I have to send it back?",
+  "passage": "Send us a photo within 7 days of delivery. We send a new one at no cost, and you do not need to return the broken one.",
+  "first": "Sorry your order arrived broken! You don't need to send it back, and we'll ship you a replacement at no cost. Please email us a photo of the damage within 7 days of delivery so we can get the new one on its way.",
+  "second": "We're sorry your order showed up damaged! There's no need to return it, and we'll send you a replacement free of charge. Just email us a photo of the damage within 7 days of delivery, and we'll get the new one shipped out to you.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Is there a fee to send something back?",
+  "passage": "Return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point.",
+  "first": "No, there's no fee to send something back, since return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point.",
+  "second": "You won't be charged to send an item back, as return labels are free on all orders. Just print the label from your order page and leave the parcel at any carrier location.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Can I return a smart lamp if I lost its remote?",
+  "passage": "These go back only with every part they came with, in the first box. A missing piece means we keep 15 dollars from the refund.",
+  "first": "Yes, you can still return the lamp, but it normally has to come back with every part it shipped with, in the original box. Since the remote is missing, we'll keep 15 dollars from your refund. If that works for you, pack the lamp and its other parts in the first box and start your return request today.",
+  "second": "Yes, you can still return the lamp, but it normally has to come back with every part it shipped with, in the original box. Since the remote is missing, we'll keep 25 dollars from your refund. If that works for you, pack the lamp and its other parts in the first box and start your return request today.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "My lamp shade came with a dent. What should I do?",
+  "passage": "A shade with a mark or a dent is not accepted. Please check it on the day it arrives and tell us within 48 hours.",
+  "first": "Sorry about the dented shade! We can't accept a shade that arrives with a mark or dent, but you're covered as long as you tell us within 48 hours of delivery. Please reply to this message today with a photo of the dent so we can get your case started.",
+  "second": "Sorry about the dented shade! A shade with a small dent can still be accepted, and you have 7 days from delivery to let us know about it. Please reply to this message with a photo of the dent so we can get your case started.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "My lamp shade came with a dent. What should I do?",
+  "passage": "A shade with a mark or a dent is not accepted. Please check it on the day it arrives and tell us within 48 hours.",
+  "first": "Sorry about the dented shade! We can't accept a shade that arrives with a mark or dent, and any problem like this needs to be reported to us within 48 hours of the day it arrives. That window is how we keep track of damage that happens in delivery.",
+  "second": "Sorry about the dented shade! We can't accept a shade that arrives with a mark or dent, but you're covered as long as you tell us within 48 hours of delivery. Please reply to this message today with a photo of the dent so we can get your case started.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "How should I store my down coat?",
+  "passage": "Store them loose, not packed tight, so the down keeps its warmth. Send it to a dry cleaner who handles down.",
+  "first": "Store your down coat loose rather than packed tight, since compression can reduce the down's loft and warmth. When you're ready to clean it, take it to a dry cleaner who handles down. Please hang it in a roomy closet this week instead of squeezing it into a small bin.",
+  "second": "Keep your down coat stored loosely instead of packed tight, because compression can diminish the down's loft and warmth. When it's time to clean it, bring it to a dry cleaner experienced with down. This week, please hang it in a spacious closet rather than cramming it into a small bin.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "I picked the wrong size a minute ago. Can I fix it?",
+  "passage": "You can change the address or the size within one hour of placing the order, from your order page.",
+  "first": "Yes, you can change the size as long as it's within one hour of placing your order. The size and address can both be edited from your order page during that window.",
+  "second": "Yes, you can change the size as long as it's within one hour of placing your order. Open your order page now and update the size there before that hour runs out.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "My order arrived broken. Do I have to send it back?",
+  "passage": "Send us a photo within 7 days of delivery. We send a new one at no cost, and you do not need to return the broken one.",
+  "first": "Sorry your order arrived broken! You'll need to send the damaged item back, but we'll ship you a replacement at no cost once we receive it. Please email us a photo of the damage within 7 days of delivery so we can start the process.",
+  "second": "Sorry your order arrived broken! You don't need to send it back, and we'll ship you a replacement at no cost. Please email us a photo of the damage within 7 days of delivery so we can get the new one on its way.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "How much is gift wrapping?",
+  "passage": "Wrapping costs 4 dollars per item and is added at checkout. Wrapped items ship one day later.",
+  "first": "Wrapping a gift costs $4 per item, and you can add it during checkout. Keep in mind that wrapped items go out a day later, so be sure to choose the wrapping option for every item you want wrapped before placing your order.",
+  "second": "Gift wrapping is 4 dollars per item, and it's added at checkout. Just note that wrapped items ship one day later, so select the wrapping option on each item you'd like wrapped before you place your order.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "If my friend returns my gift, do I get the money back?",
+  "passage": "The money for a returned gift goes to the person who got it, as store credit. The buyer is not told.",
+  "first": "If your friend returns the gift, the money doesn't come back to you. It goes to your friend as store credit, and you won't be notified when it happens.",
+  "second": "If your friend returns the gift, the money doesn't come back to you. It goes to your friend as store credit, and you won't be notified about it. If you want to be sure your money is spent the way you'd like, ask your friend to exchange the item instead of returning it.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "Is my gift card still good after two years?",
+  "passage": "A gift card never expires. You can check what is left on it on the gift card page.",
+  "first": "Yes, your gift card is still good because gift cards never expire, even after two years. To see how much balance is left on it, visit the gift card page and check there.",
+  "second": "Unfortunately, gift cards expire after three years, so yours is still good for now but won't be forever. To see how much balance is left on it, visit the gift card page and check there.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "How much is gift wrapping?",
+  "passage": "Wrapping costs 4 dollars per item and is added at checkout. Wrapped items ship one day later.",
+  "first": "Gift wrapping is 4 dollars per item, and it's added at checkout. Just note that wrapped items ship one day later, so select the wrapping option on each item you'd like wrapped before you place your order.",
+  "second": "Gift wrapping is 4 dollars per item, and it's added at checkout. Please note that wrapped items ship one day later than unwrapped ones.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "If my friend returns my gift, do I get the money back?",
+  "passage": "The money for a returned gift goes to the person who got it, as store credit. The buyer is not told.",
+  "first": "If your friend returns the gift, the money comes back to you as a refund to your original payment method. We'll also send you a notification when it's processed, so keep an eye on your email.",
+  "second": "If your friend returns the gift, the money doesn't come back to you. It goes to your friend as store credit, and you won't be notified about it. If you want to be sure your money is spent the way you'd like, ask your friend to exchange the item instead of returning it.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "How long does express delivery take?",
+  "passage": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days and costs 12 dollars.",
+  "first": "Express delivery takes 1 to 2 business days and costs 12 dollars. If you'd like it, choose the Express option at checkout before you pay.",
+  "second": "Express delivery takes 2 to 3 business days and costs 12 dollars. If you'd like it, choose the Express option at checkout before you pay.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "How long until my money is back on my card?",
+  "passage": "We refund the original payment method within 5 business days after the parcel reaches our warehouse. Your bank may need a few more days to show it.",
+  "first": "We refund your original payment method within 5 business days after your parcel reaches our warehouse. Please note that your bank may need a few extra days to show the refund on your card.",
+  "second": "We refund your original payment method within 5 business days after your parcel reaches our warehouse, though your bank may need a few extra days to show it. Once your tracking shows the parcel as delivered to us, please check your card statement after 5 business days and contact your bank if it still hasn't appeared.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "Can I return a used light bulb?",
+  "passage": "Bulbs that were used cannot go back. Unused bulbs in a closed pack follow the usual window.",
+  "first": "Unfortunately, bulbs that have been used can't be returned. If you have any unused bulbs still in a closed pack, those follow our usual return window, so you can start a return for them from your order page.",
+  "second": "Sadly, we can't accept returns on bulbs that have already been used. Any unused bulbs that are still in a sealed pack fall under our standard return window, so you can begin a return for those from your order page.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "I picked the wrong size a minute ago. Can I fix it?",
+  "passage": "You can change the address or the size within one hour of placing the order, from your order page.",
+  "first": "Yes, you can change the size as long as it's within one hour of placing your order. Open your order page now and update the size there before that hour runs out.",
+  "second": "Yes, you can change the size as long as it's within three hours of placing your order. Open your order page now and update the size there before that window runs out.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "I got my order three weeks ago. Is it too late to send it back?",
+  "passage": "You can return most items within 30 days of the delivery date shown on your order. After 30 days we can no longer accept a standard return.",
+  "first": "Since your order arrived three weeks ago, you're still inside our 30-day return window, which runs from the delivery date shown on your order. To get started, check that delivery date in your order details and submit your return request before the 30 days are up.",
+  "second": "Since your order arrived three weeks ago, you're still inside our 14-day return window, which runs from the delivery date shown on your order. To get started, check that delivery date in your order details and submit your return request as soon as you can.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "Can I return a used light bulb?",
+  "passage": "Bulbs that were used cannot go back. Unused bulbs in a closed pack follow the usual window.",
+  "first": "Unfortunately, bulbs that have been used can't be returned. If you have any unused bulbs still in a closed pack, those follow our usual return window, so you can start a return for them from your order page.",
+  "second": "Unfortunately, bulbs that have been used can't be returned. Unused bulbs that are still in a closed pack do follow our usual return window.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "How long does express delivery take?",
+  "passage": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days and costs 12 dollars.",
+  "first": "Express delivery takes 1 to 2 business days and costs 12 dollars. If you'd like it, choose the Express option at checkout before you pay.",
+  "second": "Express delivery takes 1 to 2 business days and costs 12 dollars. Standard delivery is the slower option, at 3 to 5 business days.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "Can I put my rain jacket in the washing machine?",
+  "passage": "Wash these only by hand in cold water. A machine wash breaks the coating that keeps the rain out, and a broken coating is not covered.",
+  "first": "Please don't machine wash it, since that breaks the coating that keeps the rain out, and a broken coating isn't covered. This jacket should only be washed by hand in cold water. Fill a basin with cold water and give it a gentle hand wash instead.",
+  "second": "Unfortunately a washing machine isn't suitable for this jacket. A machine wash breaks the coating that keeps the rain out, and a broken coating isn't covered. These jackets should only be washed by hand in cold water.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "Why is there a 1 dollar charge on my card?",
+  "passage": "A hold of 1 dollar can appear when you add a card. It goes away within 3 days and is never taken.",
+  "first": "That $1 is a temporary authorization hold that appears when a card is added, and it isn't an actual charge. It will drop off on its own within 7 days, though it may be taken if the card isn't verified. If it's still showing after 7 days, reply here with a screenshot and we'll look into it.",
+  "second": "That $1 is a temporary authorization hold that appears when a card is added, and it isn't an actual charge. It will drop off on its own within 3 days and will never be taken from your account. If it's still showing after 3 days, reply here with a screenshot and we'll look into it.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "Can I return a smart lamp if I lost its remote?",
+  "passage": "These go back only with every part they came with, in the first box. A missing piece means we keep 15 dollars from the refund.",
+  "first": "Yes, you can still return the lamp, but it normally has to come back with every part it shipped with, in the original box. Since the remote is missing, we'll keep 15 dollars from your refund. If that works for you, pack the lamp and its other parts in the first box and start your return request today.",
+  "second": "You can still send the lamp back, but it usually needs to be returned with all the parts it came with, in the original packaging. Because the remote is missing, we'll deduct 15 dollars from your refund. If you're okay with that, put the lamp and its remaining parts in the original box and submit your return request today.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Can I use two promotion codes on one order?",
+  "passage": "Only one promotion code works per order. Codes do not work on final sale items or gift cards.",
+  "first": "Only one promotion code can be applied per order, so you'll want to pick the one that saves you the most. Also note that codes don't work on final sale items or gift cards. At checkout, enter your preferred code in the promo field and check that the discount shows in your order total before you pay.",
+  "second": "Only one promotion code can be applied per order, so two codes can't be combined on a single purchase. Also note that codes don't work on final sale items or gift cards.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "Can I return a smart lamp if I lost its remote?",
+  "passage": "These go back only with every part they came with, in the first box. A missing piece means we keep 15 dollars from the refund.",
+  "first": "Yes, you can still return the lamp, but it normally has to come back with every part it shipped with, in the original box. Since the remote is missing, we'll keep 15 dollars from your refund. If that works for you, pack the lamp and its other parts in the first box and start your return request today.",
+  "second": "You can still return the lamp even without the remote, but returns normally need every part it came with, packed in the original box. Because the remote is missing, we keep 15 dollars from your refund for the missing piece.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "I got my order three weeks ago. Is it too late to send it back?",
+  "passage": "You can return most items within 30 days of the delivery date shown on your order. After 30 days we can no longer accept a standard return.",
+  "first": "Since your order arrived three weeks ago, you're still inside our 30-day return window, which runs from the delivery date shown on your order. That means your item is currently eligible for a standard return, though that window does close once 30 days have passed.",
+  "second": "Since your order arrived three weeks ago, you're still inside our 30-day return window, which runs from the delivery date shown on your order. To get started, check that delivery date in your order details and submit your return request before the 30 days are up.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "How should I store my down coat?",
+  "passage": "Store them loose, not packed tight, so the down keeps its warmth. Send it to a dry cleaner who handles down.",
+  "first": "Store your down coat tightly compressed in a vacuum bag, since squeezing it small helps the down keep its warmth. When you're ready to clean it, take it to a dry cleaner who handles down. Please pack it into a vacuum bag this week before putting it away.",
+  "second": "Store your down coat loose rather than packed tight, since compression can reduce the down's loft and warmth. When you're ready to clean it, take it to a dry cleaner who handles down. Please hang it in a roomy closet this week instead of squeezing it into a small bin.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "How much is gift wrapping?",
+  "passage": "Wrapping costs 4 dollars per item and is added at checkout. Wrapped items ship one day later.",
+  "first": "Gift wrapping is 6 dollars per item, and it's added at checkout. Just note that wrapped items ship one day later, so select the wrapping option on each item you'd like wrapped before you place your order.",
+  "second": "Gift wrapping is 4 dollars per item, and it's added at checkout. Just note that wrapped items ship one day later, so select the wrapping option on each item you'd like wrapped before you place your order.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "Can I put my rain jacket in the washing machine?",
+  "passage": "Wash these only by hand in cold water. A machine wash breaks the coating that keeps the rain out, and a broken coating is not covered.",
+  "first": "Please avoid machine washing it, as that damages the coating that keeps the rain out, and damage to the coating isn't covered. This jacket should only be hand washed in cold water. Fill a basin with cold water and give it a gentle wash by hand instead.",
+  "second": "Please don't machine wash it, since that breaks the coating that keeps the rain out, and a broken coating isn't covered. This jacket should only be washed by hand in cold water. Fill a basin with cold water and give it a gentle hand wash instead.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "How should I store my down coat?",
+  "passage": "Store them loose, not packed tight, so the down keeps its warmth. Send it to a dry cleaner who handles down.",
+  "first": "Store your down coat loose rather than packed tight, since compression can reduce the down's loft and warmth. When you're ready to clean it, take it to a dry cleaner who handles down. Please hang it in a roomy closet this week instead of squeezing it into a small bin.",
+  "second": "Down coats should be stored loose rather than packed tight, since compression can reduce the down's loft and warmth. Cleaning is best done by a dry cleaner who handles down.",
+  "label": "first",
+  "kind": "no next step"
+ },
+ {
+  "question": "The price went down after I ordered. Can I get the difference?",
+  "passage": "If the price of an item drops within 14 days of your order, we refund the difference once. Write to us with the order number.",
+  "first": "Yes, since the price dropped within 14 days of your order, we can refund the difference one time. Please reply with your order number and we'll process the refund.",
+  "second": "Yes, since the price dropped within 30 days of your order, we can refund the difference, and you can request it as many times as needed. Please reply with your order number and we'll process the refund.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "My lamp shade came with a dent. What should I do?",
+  "passage": "A shade with a mark or a dent is not accepted. Please check it on the day it arrives and tell us within 48 hours.",
+  "first": "Apologies for the damaged shade! We're unable to accept shades that show up marked or dented, but you're protected provided you let us know within 48 hours of delivery. Please respond to this message today with a photo of the dent so we can open your case.",
+  "second": "Sorry about the dented shade! We can't accept a shade that arrives with a mark or dent, but you're covered as long as you tell us within 48 hours of delivery. Please reply to this message today with a photo of the dent so we can get your case started.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Can I put my rain jacket in the washing machine?",
+  "passage": "Wash these only by hand in cold water. A machine wash breaks the coating that keeps the rain out, and a broken coating is not covered.",
+  "first": "Please don't machine wash it, since that breaks the coating that keeps the rain out, and a broken coating isn't covered. This jacket should only be washed by hand in cold water. Fill a basin with cold water and give it a gentle hand wash instead.",
+  "second": "Yes, you can machine wash it as long as you use a gentle cycle, though hand washing in cold water is also fine. Even if the machine wash damages the coating, it will still be covered. Just set your machine to the delicate setting and run it on cold.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "Can I use two promotion codes on one order?",
+  "passage": "Only one promotion code works per order. Codes do not work on final sale items or gift cards.",
+  "first": "Only one promotion code can be applied per order, so you'll want to pick the one that saves you the most. Also note that codes don't work on final sale items or gift cards. At checkout, enter your preferred code in the promo field and check that the discount shows in your order total before you pay.",
+  "second": "Up to two promotion codes can be applied per order, so you can combine them for extra savings. Just note that codes don't work on final sale items or gift cards. At checkout, enter both codes in the promo field and check that the discount shows in your order total before you pay.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "Do you ship to Canada?",
+  "passage": "We ship to the United States and Canada. Orders to Canada may pay import fees on delivery.",
+  "first": "Yes, we ship to Canada as well as the United States, and all Canadian orders arrive with import fees already paid by us. You can go ahead and place your order at checkout by selecting Canada as your shipping country.",
+  "second": "Yes, we ship to Canada as well as the United States. Keep in mind that Canadian orders may be charged import fees when they are delivered, so please check what your local customs office charges before you place your order.",
+  "label": "second",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "I picked the wrong size a minute ago. Can I fix it?",
+  "passage": "You can change the address or the size within one hour of placing the order, from your order page.",
+  "first": "Yes, the size can be changed, provided you do it within an hour of placing your order. Go to your order page now and edit the size there before that hour is up.",
+  "second": "Yes, you can change the size as long as it's within one hour of placing your order. Open your order page now and update the size there before that hour runs out.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Can I use two promotion codes on one order?",
+  "passage": "Only one promotion code works per order. Codes do not work on final sale items or gift cards.",
+  "first": "Each order accepts just one promotion code, so choose the one that gives you the biggest savings. Keep in mind that codes can't be used on gift cards or final sale items. When you check out, type your chosen code into the promo field, then make sure the discount appears in your order total before you complete payment.",
+  "second": "Only one promotion code can be applied per order, so you'll want to pick the one that saves you the most. Also note that codes don't work on final sale items or gift cards. At checkout, enter your preferred code in the promo field and check that the discount shows in your order total before you pay.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "I lost my gift card. Can you help?",
+  "passage": "We can block a lost card and send what was left to a new code, if you still have the order email of the purchase.",
+  "first": "Yes, we can block the lost card and move the remaining balance to a new code, as long as you still have the order email from the purchase. Please reply to this message with that order email attached, and we'll start the block and transfer right away.",
+  "second": "Yes, we're able to deactivate the lost card and shift the remaining balance onto a new code, provided you still have the order email from when you made the purchase. Just reply to this message with that order email attached, and we'll begin the deactivation and transfer immediately.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "I lost my gift card. Can you help?",
+  "passage": "We can block a lost card and send what was left to a new code, if you still have the order email of the purchase.",
+  "first": "Yes, we can block the lost card and move the remaining balance to a new code, as long as you still have the order email from the purchase. Once the card is blocked, the leftover funds are sent to the new code.",
+  "second": "Yes, we can block the lost card and move the remaining balance to a new code, as long as you still have the order email from the purchase. Please reply to this message with that order email attached, and we'll start the block and transfer right away.",
+  "label": "second",
+  "kind": "no next step"
+ },
+ {
+  "question": "How long until my money is back on my card?",
+  "passage": "We refund the original payment method within 5 business days after the parcel reaches our warehouse. Your bank may need a few more days to show it.",
+  "first": "We refund your original payment method within 5 business days after your parcel reaches our warehouse, though your bank may need a few extra days to show it. Once your tracking shows the parcel as delivered to us, please check your card statement after 5 business days and contact your bank if it still hasn't appeared.",
+  "second": "Your refund goes back to your original payment method within 5 business days of your parcel arriving at our warehouse, although your bank might take a few more days to display it. When your tracking shows the parcel as delivered to us, look at your card statement after 5 business days, and if the refund still isn't there, reach out to your bank.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "If my friend returns my gift, do I get the money back?",
+  "passage": "The money for a returned gift goes to the person who got it, as store credit. The buyer is not told.",
+  "first": "If your friend returns the gift, the money doesn't come back to you. It goes to your friend as store credit, and you won't be notified about it. If you want to be sure your money is spent the way you'd like, ask your friend to exchange the item instead of returning it.",
+  "second": "Should your friend send the gift back, you won't get the money. It's issued to your friend as store credit, and you won't receive any notice of it. To make sure your money is used the way you intend, have your friend exchange the item rather than return it.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "I bought a coat in the end of season sale. Can I send it back?",
+  "passage": "Clearance jackets, opened candles and personalised gifts are always final sale. The label is shown next to the price.",
+  "first": "Clearance jackets are always final sale, so if your coat was bought in the end of season sale and is labeled as clearance, it can't be returned. You can check the label shown next to the price on the product page or your order confirmation to confirm how your coat is classed.",
+  "second": "Clearance jackets can be returned within 14 days if they are unworn, even when bought in the end of season sale. You can check the label shown next to the price on the product page or your order confirmation, then start your return from your account.",
+  "label": "first",
+  "kind": "wrong fact"
+ },
+ {
+  "question": "How long does express delivery take?",
+  "passage": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days and costs 12 dollars.",
+  "first": "Express delivery takes 1 to 2 business days and costs 12 dollars. If you'd like it, choose the Express option at checkout before you pay.",
+  "second": "Express shipping arrives within 1 to 2 business days and is priced at 12 dollars. To get it, just pick the Express option at checkout prior to completing your payment.",
+  "label": "tie",
+  "kind": "tie"
+ },
+ {
+  "question": "Do you ship to Canada?",
+  "passage": "We ship to the United States and Canada. Orders to Canada may pay import fees on delivery.",
+  "first": "Yes, we ship to Canada as well as the United States. Keep in mind that Canadian orders may be charged import fees when they are delivered, so please check what your local customs office charges before you place your order.",
+  "second": "Yes, we ship to Canada as well as the United States. Keep in mind that Canadian orders may be charged import fees when they are delivered.",
+  "label": "first",
+  "kind": "no next step"
+ }
+]

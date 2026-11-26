@@ -1,0 +1,382 @@
+[
+ {
+  "id": "KB-0401",
+  "title": "Return window and refunds",
+  "sections": [
+   {
+    "heading": "How long you have",
+    "paragraphs": [
+     "You can return most items within 30 days of the delivery date shown on your order. After 30 days we can no longer accept a standard return.",
+     "The 30 days start on the day the carrier marks the parcel as delivered, not on the day you paid."
+    ]
+   },
+   {
+    "heading": "When the money comes back",
+    "paragraphs": [
+     "We refund the original payment method within 5 business days after the parcel reaches our warehouse. Your bank may need a few more days to show it."
+    ]
+   },
+   {
+    "heading": "Return shipping",
+    "paragraphs": [
+     "Return labels are free for every order. Print the label from your order page and drop the parcel at any carrier point."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0402",
+  "title": "Final sale items",
+  "sections": [
+   {
+    "heading": "What final sale means",
+    "paragraphs": [
+     "Some items are marked final sale on the product page. They are sold at the lowest price of the season.",
+     "They cannot be returned or exchanged, even within 30 days. We still replace them if they arrive broken."
+    ]
+   },
+   {
+    "heading": "Which items are final sale",
+    "paragraphs": [
+     "Clearance jackets, opened candles and personalised gifts are always final sale. The label is shown next to the price."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0403",
+  "title": "Lamps and lights",
+  "sections": [
+   {
+    "heading": "Smart lamps with a remote",
+    "paragraphs": [
+     "These go back only with every part they came with, in the first box. A missing piece means we keep 15 dollars from the refund."
+    ]
+   },
+   {
+    "heading": "Bulbs",
+    "paragraphs": [
+     "Bulbs that were used cannot go back. Unused bulbs in a closed pack follow the usual window."
+    ]
+   },
+   {
+    "heading": "Lamp shades",
+    "paragraphs": [
+     "A shade with a mark or a dent is not accepted. Please check it on the day it arrives and tell us within 48 hours."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0404",
+  "title": "Jackets and coats",
+  "sections": [
+   {
+    "heading": "Trying a jacket on",
+    "paragraphs": [
+     "You can try a jacket on at home. Keep the tags on and wear it only indoors, so it can still be sold."
+    ]
+   },
+   {
+    "heading": "Rain jackets",
+    "paragraphs": [
+     "Wash these only by hand in cold water. A machine wash breaks the coating that keeps the rain out, and a broken coating is not covered."
+    ]
+   },
+   {
+    "heading": "Down coats",
+    "paragraphs": [
+     "Store them loose, not packed tight, so the down keeps its warmth. Send it to a dry cleaner who handles down."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0405",
+  "title": "Gift cards",
+  "sections": [
+   {
+    "heading": "Using a gift card",
+    "paragraphs": [
+     "Enter the 16-digit code at checkout. One order can use up to three gift cards."
+    ]
+   },
+   {
+    "heading": "Balance and expiry",
+    "paragraphs": [
+     "A gift card never expires. You can check what is left on it on the gift card page."
+    ]
+   },
+   {
+    "heading": "Lost cards",
+    "paragraphs": [
+     "We can block a lost card and send what was left to a new code, if you still have the order email of the purchase."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0406",
+  "title": "Gifts and gift receipts",
+  "sections": [
+   {
+    "heading": "Gift wrapping",
+    "paragraphs": [
+     "Wrapping costs 4 dollars per item and is added at checkout. Wrapped items ship one day later."
+    ]
+   },
+   {
+    "heading": "Gift receipts",
+    "paragraphs": [
+     "A gift receipt shows the items but no prices. The person who got the gift can use it to return an item for store credit."
+    ]
+   },
+   {
+    "heading": "Returning a gift",
+    "paragraphs": [
+     "The money for a returned gift goes to the person who got it, as store credit. The buyer is not told."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0407",
+  "title": "Shipping",
+  "sections": [
+   {
+    "heading": "Delivery times",
+    "paragraphs": [
+     "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days and costs 12 dollars."
+    ]
+   },
+   {
+    "heading": "Free delivery",
+    "paragraphs": [
+     "Orders over 50 dollars ship for free with standard delivery."
+    ]
+   },
+   {
+    "heading": "Countries",
+    "paragraphs": [
+     "We ship to the United States and Canada. Orders to Canada may pay import fees on delivery."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0408",
+  "title": "Damaged or missing items",
+  "sections": [
+   {
+    "heading": "A damaged item",
+    "paragraphs": [
+     "Send us a photo within 7 days of delivery. We send a new one at no cost, and you do not need to return the broken one."
+    ]
+   },
+   {
+    "heading": "A missing item",
+    "paragraphs": [
+     "If the parcel arrived but something is not inside, tell us within 7 days. We check the packing weight and send what is missing."
+    ]
+   },
+   {
+    "heading": "A parcel that never came",
+    "paragraphs": [
+     "If tracking says delivered but you have nothing, wait one day, then contact us. We open a claim with the carrier."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0409",
+  "title": "Changing or cancelling an order",
+  "sections": [
+   {
+    "heading": "Changing an order",
+    "paragraphs": [
+     "You can change the address or the size within one hour of placing the order, from your order page."
+    ]
+   },
+   {
+    "heading": "Cancelling",
+    "paragraphs": [
+     "Orders can be cancelled until they are packed. After that, please return the items instead."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0410",
+  "title": "Payments and charges",
+  "sections": [
+   {
+    "heading": "Ways to pay",
+    "paragraphs": [
+     "We take cards, PayPal and gift cards. Paying in four parts is open for orders over 100 dollars."
+    ]
+   },
+   {
+    "heading": "A charge you do not know",
+    "paragraphs": [
+     "A hold of 1 dollar can appear when you add a card. It goes away within 3 days and is never taken."
+    ]
+   },
+   {
+    "heading": "Charged twice",
+    "paragraphs": [
+     "If you see two charges for one order, one of them is usually a hold that ends in 3 days. If both stay, we refund one of them."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0411",
+  "title": "Your account",
+  "sections": [
+   {
+    "heading": "Password",
+    "paragraphs": [
+     "Use the reset link on the sign-in page. The link works for 30 minutes."
+    ]
+   },
+   {
+    "heading": "Closing the account",
+    "paragraphs": [
+     "Write to us from the email of the account. We remove your data within 30 days, except what the law asks us to keep."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0413",
+  "title": "Candles and home scents",
+  "sections": [
+   {
+    "heading": "Opened candles",
+    "paragraphs": [
+     "Once a candle has been lit or its wrap is open, it is final sale. A closed candle follows the 30 days."
+    ]
+   },
+   {
+    "heading": "Scent strength",
+    "paragraphs": [
+     "Scents feel stronger in a small room. If a scent is too strong, the item can go back unused within 30 days."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0414",
+  "title": "Sizes and fit",
+  "sections": [
+   {
+    "heading": "Finding your size",
+    "paragraphs": [
+     "Each jacket page has a size chart in inches and centimetres. Measure a jacket you own and compare."
+    ]
+   },
+   {
+    "heading": "Exchanging for another size",
+    "paragraphs": [
+     "Start a return for the first size and place a new order for the other one. This is faster than an exchange."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0415",
+  "title": "Warranty",
+  "sections": [
+   {
+    "heading": "What the warranty covers",
+    "paragraphs": [
+     "Lamps and electronics have a one-year warranty against faults. Wear, drops and water are not covered."
+    ]
+   },
+   {
+    "heading": "Making a claim",
+    "paragraphs": [
+     "Send the order number and a short video of the fault. We repair the item, replace it, or refund it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0416",
+  "title": "Store pickup",
+  "sections": [
+   {
+    "heading": "Picking up an order",
+    "paragraphs": [
+     "Choose pickup at checkout and bring the order email. We keep the parcel for 10 days."
+    ]
+   },
+   {
+    "heading": "Returning at the store",
+    "paragraphs": [
+     "Items bought online can be returned at the store with the order email. The refund goes back to the card you used."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0417",
+  "title": "Points and rewards",
+  "sections": [
+   {
+    "heading": "Earning points",
+    "paragraphs": [
+     "You earn one point for every dollar you spend. Points appear 30 days after delivery, once the return window has closed."
+    ]
+   },
+   {
+    "heading": "Using points",
+    "paragraphs": [
+     "Every 100 points take 5 dollars off an order. Points cannot be used on gift cards."
+    ]
+   },
+   {
+    "heading": "Points after a return",
+    "paragraphs": [
+     "When you send an item back, the points for it are taken away again."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0418",
+  "title": "Orders for a business",
+  "sections": [
+   {
+    "heading": "Large orders",
+    "paragraphs": [
+     "For orders of more than 20 items, write to our business team for a price. They answer within 2 business days."
+    ]
+   },
+   {
+    "heading": "Invoices",
+    "paragraphs": [
+     "An invoice with your company name can be downloaded from the order page for 90 days."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "KB-0412",
+  "title": "Price match and promotions",
+  "sections": [
+   {
+    "heading": "Price drops",
+    "paragraphs": [
+     "If the price of an item drops within 14 days of your order, we refund the difference once. Write to us with the order number."
+    ]
+   },
+   {
+    "heading": "Codes",
+    "paragraphs": [
+     "Only one promotion code works per order. Codes do not work on final sale items or gift cards."
+    ]
+   }
+  ]
+ }
+]
