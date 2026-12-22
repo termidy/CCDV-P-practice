@@ -46,7 +46,8 @@ def send(case, max_tokens, messages=None):
             messages=messages or case["messages"],
         )
     except anthropic.APIStatusError as e:
-        return {"status": e.status_code,
+        wait = e.response.headers.get("retry-after", 2)
+        return {"status": e.status_code, "wait": float(wait),
                 "error": e.body["error"]["message"]}
     cost = (r.usage.input_tokens * PRICE["in"]
             + r.usage.output_tokens * PRICE["out"]) / 1_000_000

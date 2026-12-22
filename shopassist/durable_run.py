@@ -75,7 +75,7 @@ def run():
     os.remove(CHECKPOINT)
 
 
-if CRASH:
-    store.reset()
+if CRASH and not os.path.exists(CHECKPOINT):
+    store.reset()     # a resumed run keeps its record
 run()
 print("store:", store.counts())
